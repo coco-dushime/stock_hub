@@ -1,6 +1,5 @@
 # Stock Management System (SMS)
 
-National Practical Exam Project
 
 ## Installation
 
